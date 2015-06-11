@@ -15,3 +15,4 @@ Need data for poundage per fishery.
 Resources: 
 
 http://www.ers.usda.gov/data-products/aquaculture-data.aspx
+http://www.agcensus.usda.gov/Publications/2002/Aquaculture/index.asp
