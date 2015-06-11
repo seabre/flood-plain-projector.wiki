@@ -10,6 +10,7 @@ Separate into two maps.
 2. Flood plain layers map.
   * Just show the sea level for the plain layers map.
 
+Need data for poundage per fishery.
 
 Resources: 
 
